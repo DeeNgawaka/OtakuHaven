@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Otaku Haven | Anime Showcase</title>
+    <meta
+      name="description"
+      content="An anime-inspired website for an IT Level 5 assessment project."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="#home" class="brand">Otaku Haven</a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Open menu"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav">
+          <a href="#home">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#genres">Genres</a>
+          <a href="#manga">Manga</a>
+          <a href="#events">Events</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" type="button">
+          Toggle theme
+        </button>
+
+        <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">
+          Music: Off
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Anime • Manga • Cosplay</p>
+            <h1>Step into a world of colour, action and imagination.</h1>
+            <div class="hero-actions">
+              <a class="btn-primary" href="#featured">Explore Series</a>
+              <a class="btn-secondary" href="#gallery">View Gallery</a>
+            </div>
+          </div>
+
+          <div class="hero-panel-stack">
+            <div class="hero-card">
+              <div class="hero-badge">Anime Top Pick</div>
+              <h2>Naruto / Naruto Shippuden</h2>
+              <p>
+                A legendary ninja journey packed with perseverance, friendship,
+                emotional battles, and unforgettable growth.
+              </p>
+              <div class="stat-row">
+                <div>
+                  <strong>720</strong>
+                  <span>Episodes</span>
+                </div>
+                <div>
+                  <strong>Iconic</strong>
+                  <span>Legacy</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card hero-card-secondary">
+              <div class="hero-badge">Manga Top Pick</div>
+              <h2>Demon Slayer: Kimetsu no Yaiba</h2>
+              <p>
+                A beautifully illustrated manga packed with emotional stakes,
+                fierce sword battles, and a heartfelt sibling story.
+              </p>
+              <div class="stat-row">
+                <div>
+                  <strong>23</strong>
+                  <span>Volumes</span>
+                </div>
+                <div>
+                  <strong>Best Seller</strong>
+                  <span>Manga</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h1 class="featured-title">Anime</h1>
+            <p class="eyebrow">Featured picks</p>
+            <h2>Anime showcase: favourites and classics</h2>
+          </div>
+
+          <div class="card-grid">
+            <article class="anime-card" data-category="action" role="button" tabindex="0" aria-expanded="false">
+              <div class="card-image image-naruto"></div>
+              <div class="card-content">
+                <h3>Naruto</h3>
+                <p>
+                  A classic ninja story about perseverance, friendship, and rising above every obstacle.
+                </p>
+                <div class="fan-favourite-panel" hidden>
+                  <p class="fan-favourite-blurb">
+                    Fans love Naruto because it turns determination into a deeply emotional journey of growth, loyalty, and heart.
+                  </p>
+                  <div class="fan-favourite-gallery">
+                    <img src="https://i.pinimg.com/736x/05/20/95/05209578d20ec18d4aba21d2508c2a9e.jpg" alt="Naruto themed scene 1" />
+                    <img src="https://i.pinimg.com/736x/ae/be/81/aebe81ffb57853c758a85fe2b9c0b98d.jpg" alt="Naruto themed scene 2" />
+                    <img src="https://i.pinimg.com/1200x/76/4d/73/764d73cb49c3dac16cce4794d914a1f4.jpg" alt="Naruto themed scene 3" />
+                    <img src="https://i.pinimg.com/736x/c1/f8/b2/c1f8b2c72f33dbb8788635e0eade32db.jpg" alt="Naruto themed scene 4" />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="anime-card" data-category="fantasy" role="button" tabindex="0" aria-expanded="false">
+              <div class="card-image image-demon-slayer"></div>
+              <div class="card-content">
+                <h3>Demon Slayer</h3>
+                <p>
+                  A visually striking adventure filled with family emotion, powerful demons, and heroic resolve.
+                </p>
+                <div class="fan-favourite-panel" hidden>
+                  <p class="fan-favourite-blurb">
+                    Demon Slayer stays a fan favourite because its animation, emotional stakes, and heroic battles create an instant, unforgettable impact.
+                  </p>
+                  <div class="fan-favourite-gallery">
+                    <img src="https://i.pinimg.com/736x/9b/e7/39/9be739a6c1dd24e89bef82500d6492e7.jpg" alt="Demon Slayer themed scene 1" />
+                    <img src="https://i.pinimg.com/736x/39/2c/01/392c013a36b62a498301fe172277d1da.jpg" alt="Demon Slayer themed scene 2" />
+                    <img src="https://i.pinimg.com/736x/76/c6/91/76c6914321296127081043375773092b.jpg" alt="Demon Slayer themed scene 3" />
+                    <img src="https://i.pinimg.com/736x/7a/65/0e/7a650e4ee5f16f891a8d849e4e4adc75.jpg" alt="Demon Slayer themed scene 4" />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="anime-card" data-category="adventure" role="button" tabindex="0" aria-expanded="false">
+              <div class="card-image image-one-piece"></div>
+              <div class="card-content">
+                <h3>One Piece</h3>
+                <p>
+                  A legendary pirate adventure built around friendship, freedom, and chasing extraordinary dreams.
+                </p>
+                <div class="fan-favourite-panel" hidden>
+                  <p class="fan-favourite-blurb">
+                    One Piece is a fan favourite because it gives viewers a huge world of adventure, unforgettable characters, and a sense of endless discovery.
+                  </p>
+                  <div class="fan-favourite-gallery">
+                    <img src="https://i.pinimg.com/736x/c9/5b/de/c95bde62b2936a56c9edb7f560d628f1.jpg" alt="One Piece themed scene 1" />
+                    <img src="https://i.pinimg.com/1200x/0d/98/b2/0d98b2916254548f2c79a57eb8768969.jpg" alt="One Piece themed scene 2" />
+                    <img src="https://i.pinimg.com/736x/03/96/a0/0396a078a999a1b0521bd48e5ff20bc7.jpg" alt="One Piece themed scene 3" />
+                    <img src="https://i.pinimg.com/736x/92/ac/23/92ac23c9990cbea4a8f30ae623b97dc4.jpg" alt="One Piece themed scene 4" />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="anime-card" data-category="thriller" role="button" tabindex="0" aria-expanded="false">
+              <div class="card-image image-kakegurui"></div>
+              <div class="card-content">
+                <h3>Kakegurui</h3>
+                <p>
+                  A high-stakes gambling drama where every hand, risk, and twist pushes the tension higher.
+                </p>
+                <div class="fan-favourite-panel" hidden>
+                  <p class="fan-favourite-blurb">
+                    Kakegurui is adored for its wild energy, intense strategy, and the thrill of seeing characters risk everything for the next big gamble.
+                  </p>
+                  <div class="fan-favourite-gallery">
+                    <img src="https://i.pinimg.com/736x/b5/df/81/b5df81821caff8ec2334ff163fd000af.jpg" alt="Kakegurui themed scene 1" />
+                    <img src="https://i.pinimg.com/736x/e1/12/a9/e112a908da5cee559fc8f07ab8ddedf6.jpg" alt="Kakegurui themed scene 2" />
+                    <img src="https://i.pinimg.com/736x/22/d3/ca/22d3ca6b29c68b96236745d75f278373.jpg" alt="Kakegurui themed scene 3" />
+                    <img src="https://i.pinimg.com/736x/b9/ed/a5/b9eda5e0363e69bc058948f6e5156392.jpg" alt="Kakegurui themed scene 4" />
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Anime list</p>
+            <h2>Series included on the website</h2>
+          </div>
+
+          <div id="anime-list" class="anime-list" aria-label="Anime poster gallery"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt vote-section">
+        <div class="container split-layout">
+          <div>
+            <p class="eyebrow">Why anime?</p>
+            <h2>Anime combines storytelling, art and emotion.</h2>
+            <p>
+              From dramatic action to emotional character arcs, anime offers
+              something for every type of viewer. Its art style, music, and
+              world-building make it stand out globally.
+            </p>
+          </div>
+
+          <div class="quote-box">
+            “Anime is more than entertainment — it is storytelling with soul.”
+          </div>
+        </div>
+      </section>
+
+      <section id="ghibli" class="section ghibli-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Studio Ghibli</p>
+            <h2>Childhood Fvaourite</h2>
+            <p>
+              Studio Ghibli films are known for breathtaking animation, emotional storytelling,
+              and memorable characters. They blend wonder, nature, and human feeling in a way
+              that continues to inspire anime fans across generations.
+            </p>
+          </div>
+
+          <div class="ghibli-grid">
+            <article class="ghibli-card">
+              <h3>Spirited Away</h3>
+              <p>
+                A magical coming-of-age journey through a mysterious spirit world filled with
+                unforgettable characters and imagination.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/736x/fd/e0/4b/fde04b43ce192b51234ca80d1d73f1b7.jpg"
+                alt="Spirited Away scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>My Neighbor Totoro</h3>
+              <p>
+                A warm and gentle story about childhood wonder, family, and the quiet magic
+                hidden in everyday life.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/736x/b6/35/6e/b6356e388c06bbec486f9965f7f97515.jpg"
+                alt="My Neighbor Totoro scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>Howl's Moving Castle</h3>
+              <p>
+                A beautiful fantasy adventure about identity, love, and courage set inside one
+                of anime's most iconic worlds.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/1200x/11/c5/66/11c5666a5343d511ae7df7e589115c98.jpg"
+                alt="Howl's Moving Castle scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>Princess Mononoke</h3>
+              <p>
+                A powerful tale of nature, conflict, and balance that blends breathtaking visuals
+                with one of Ghibli's deepest stories.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/736x/57/3a/d5/573ad5a5fce1c9dd024eacc690aa4aee.jpg"
+                alt="Princess Mononoke scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>Kiki's Delivery Service</h3>
+              <p>
+                A charming story about growing independence, confidence, and finding your place in
+                the world.
+              </p>
+              <img
+                class="ghibli-card-image ghibli-card-image-kiki"
+                src="https://i.pinimg.com/1200x/fd/d7/3e/fdd73ea8da5d9543dcc90e8177b53d26.jpg"
+                alt="Kiki's Delivery Service scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>Ponyo</h3>
+              <p>
+                A colorful ocean fantasy full of wonder, friendship, and childlike magic that feels
+                warm and joyful.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/736x/c3/64/32/c36432ae96a68fa9a2f9021fab8b9229.jpg"
+                alt="Ponyo scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>Castle in the Sky</h3>
+              <p>
+                A classic sky-high adventure with airships, hidden kingdoms, and timeless excitement.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/1200x/90/0e/da/900eda397274bf220053153e1e598162.jpg"
+                alt="Castle in the Sky scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>The Secret World of Arrietty</h3>
+              <p>
+                A gentle fantasy about tiny people who live secretly beneath a house, and the friendship
+                that forms when Arrietty is discovered by a human boy.
+              </p>
+              <img
+                class="ghibli-card-image"
+                src="https://i.pinimg.com/1200x/19/c7/17/19c7179f00eef98a71d6be71f346424e.jpg"
+                alt="The Secret World of Arrietty scene"
+              />
+            </article>
+
+            <article class="ghibli-card">
+              <h3>The Cat Returns</h3>
+              <p>
+                A whimsical adventure about a girl who is whisked into a cat kingdom after saving a cat,
+                where she must find her way home before she is forced to marry a cat prince.
+              </p>
+              <img
+                class="ghibli-card-image ghibli-card-image-cat-returns"
+                src="https://i.pinimg.com/736x/5a/b6/86/5ab6862746edf8a8b7a67fc22866ee36.jpg"
+                alt="The Cat Returns scene"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="genres" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Genres and mood</p>
+            <h2>Find your favourite style of anime</h2>
+          </div>
+
+          <div class="genre-grid">
+            <div class="genre-card">
+              <h3>Action</h3>
+              <p>Attack on Titan, Demon Slayer: Kimetsu no Yaiba, Jujutsu Kaisen, Naruto / Naruto Shippuden, Bleach, My Hero Academia</p>
+            </div>
+            <div class="genre-card">
+              <h3>Psychological</h3>
+              <p>Death Note, Steins;Gate, Kakegurui, Code Geass: Lelouch of the Rebellion, Tokyo Ghoul</p>
+            </div>
+            <div class="genre-card">
+              <h3>Adventure</h3>
+              <p>One Piece, Hunter x Hunter, Vinland Saga, Cowboy Bebop</p>
+            </div>
+            <div class="genre-card">
+              <h3>Fantasy and Drama</h3>
+              <p>Fullmetal Alchemist: Brotherhood, Frieren: Beyond Journey's End, Solo Leveling</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt vote-section">
+        <div class="container poll-wrap">
+          <div>
+            <p class="eyebrow">Fan vote</p>
+            <h2>Which anime style do you most connect with?</h2>
+          </div>
+
+          <form id="vote-form" class="vote-form">
+            <label><input type="radio" name="anime-style" value="Epic battles" /> Epic battles</label>
+            <label><input type="radio" name="anime-style" value="Mind-bending thrillers" /> Mind-bending thrillers</label>
+            <label><input type="radio" name="anime-style" value="Heartfelt stories" /> Heartfelt stories</label>
+            <label><input type="radio" name="anime-style" value="Sci-fi adventures" /> Sci-fi adventures</label>
+            <button type="submit" class="btn-primary">Vote</button>
+            <p id="vote-message" class="form-message"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="manga" class="section manga-section">
+        <div class="container">
+          <div class="section-heading manga-heading">
+            <h1 class="featured-title">Manga</h1>
+            <p class="eyebrow">Manga spotlight</p>
+            <h2>Where the stories begin on the page</h2>
+            <p>
+              Manga is a huge part of anime culture, giving fans another way to experience
+              the worlds, characters, and storytelling they love. From long-running adventures
+              to darker psychological series, manga often shapes the visual identity and emotional
+              depth that later appear in anime adaptations.
+            </p>
+            <p>
+              Titles like Naruto, One Piece, Death Note, Bleach, and Fullmetal Alchemist have built
+              massive fan communities through both their manga and anime versions, proving how powerful
+              the format is for storytelling, art, and character development.
+            </p>
+          </div>
+
+          <div class="manga-grid">
+            <div class="manga-card">
+              <span class="manga-label">Naruto</span>
+              <h3>Naruto / Naruto Shippuden</h3>
+              <p>A legendary shonen manga known for emotional character growth, unforgettable rivalries, and the dream of becoming Hokage.</p>
+              <div class="manga-image manga-image-naruto" aria-hidden="true"></div>
+            </div>
+            <div class="manga-card">
+              <span class="manga-label">Demon Slayer</span>
+              <h3>Demon Slayer: Kimetsu no Yaiba</h3>
+              <p>Beautifully drawn sword fights, strong family emotion, and a dramatic journey that made it one of the biggest modern manga hits.</p>
+              <div class="manga-image manga-image-demon-slayer" aria-hidden="true"></div>
+            </div>
+            <div class="manga-card">
+              <span class="manga-label">Solo Leveling</span>
+              <h3>Solo Leveling</h3>
+              <p>Explosive action, striking visuals, and a powerful rise-from-nothing story that keeps readers hooked chapter after chapter.</p>
+              <div class="manga-image manga-image-solo-leveling" aria-hidden="true"></div>
+            </div>
+            <div class="manga-card">
+              <span class="manga-label">More favourites</span>
+              <h3>One Piece • Death Note • Fullmetal Alchemist</h3>
+              <p>These titles show the range of manga storytelling, from epic adventure to dark strategy and emotionally rich fantasy.</p>
+              <div class="manga-image manga-image-favourites" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt ongoing-manga-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Ongoing manga</p>
+            <h2>Excellent series still releasing new chapters</h2>
+            <p>
+              If you want manga that still feels active week to week, these are some standout series
+              currently releasing brand-new chapters on a highly regular schedule.
+            </p>
+          </div>
+
+          <div class="ongoing-manga-grid">
+            <div class="ongoing-manga-card">
+              <span class="manga-label">Weekly drops</span>
+              <h3>Kagurabachi • One Piece • Dandadan</h3>
+              <p>
+                Fast, exciting weekly releases that keep readers constantly checking for the next chapter.
+              </p>
+            </div>
+            <div class="ongoing-manga-card">
+              <span class="manga-label">Bi-weekly / monthly drops</span>
+              <h3>Spy x Family • Record of Ragnarok • Twin Star Exorcists</h3>
+              <p>
+                Longer waits, but consistently rewarding chapters that keep momentum going for dedicated fans.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="section section-alt armageddon-section">
+        <div class="container split-layout">
+          <div>
+            <p class="eyebrow">Featured event</p>
+            <h2>Armageddon Expo</h2>
+            <p>
+              Are you an anime, cosplay, gaming and pop-culture nerd? Looking
+              for something fun to do? Then the Armageddon Expo is just the event for you!
+            </p>
+            <p>
+              New Zealand’s most exciting Science Fiction and Entertainment Expo.
+              Armageddon Expo showcases some of the greatest pop culture names in
+              comics, movies, television, animation and gaming. Our events highlight
+              the best in collectables, merchandise, gaming and memorabilia, from both
+              industry and the fans. They present amazing costumes, props, art and impressive
+              fan-based cosplay, coupled with innovative customer interactions. This is an event
+              you don’t want to miss out on! They have five events each year, hosted in
+              various locations.
+            </p>
+            <p>
+              Make sure you check out their website for information on upcoming events and tickets.
+            </p>
+            <div class="event-callout">
+              Cosplay, collectables, gaming and pop culture come together in one event.
+            </div>
+            <div class="event-video">
+              <iframe
+                id="event-video-player"
+                width="560"
+                height="315"
+                src="https://www.youtube-nocookie.com/embed/b-FBArwkSNM?enablejsapi=1&autoplay=1&playsinline=1&mute=1"
+                title="Armageddon Expo featured video"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <a class="btn-primary" href="https://www.armageddonexpo.com/" target="_blank" rel="noopener noreferrer">
+              Visit Armageddon Expo
+            </a>
+          </div>
+
+          <div class="quote-box" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Gallery</p>
+            <h2>Armageddon Expo Cosplay Gallery</h2>
+            <p>
+              Bring your favorite heroes to life and take your craftsmanship to New Zealand’s biggest pop-culture stage. Whether you are chasing championship glory or sharing your passion with the community, your ultimate cosplay moment starts here.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-item tall"></div>
+            <div class="gallery-item wide"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item wide"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item tall"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item wide"></div>
+            <div class="gallery-item"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="quiz" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Quiz</p>
+            <h2>Ultimate Anime Trivia Quiz</h2>
+          </div>
+
+          <div id="quiz-list" class="quiz-list"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Get in touch</p>
+            <h2>Let’s talk anime.</h2>
+            <p>
+              This page is designed as a showcase website. You can use the form
+              below to add a message, visitor feedback, or a fan comment.
+            </p>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Favourite anime
+              <input type="text" name="anime" placeholder="e.g. Naruto" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell us what you love about anime"></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Send</button>
+            <p id="form-message" class="form-message"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p>© 2026 Otaku Haven - Anime Assessment Website</p>
+          <p class="footer-note">A fan-inspired anime showcase designed for an IT Level 5 project.</p>
+        </div>
+        <a href="#home" class="footer-link">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
